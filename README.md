@@ -1,9 +1,9 @@
-# ROBOCON_Volleyball_Robot
-
 ## Volleyball robot for Robocon competition
 
 [奖状_个人_二等奖.pdf](https://github.com/user-attachments/files/33045287/_._.pdf)
 [奖状_队伍_二等奖.pdf](https://github.com/user-attachments/files/34113990/_._.pdf)
+
+<img width="480" alt="robot_compressed" src="https://github.com/user-attachments/assets/f3f91c08-7e41-4bc2-a0fd-208b7810dd06" />
 
 # 排球二车: ROS2 全向轮接球机器人控制工程
 
